@@ -1,6 +1,0 @@
-StudentID,StudentName,Attendance_Percentage,Average_Grade,Failed_Assignments,Behavior_Incidents,risk_levels
-101,John Doe,95,88,0,0,Low
-102,Jane Smith,78,72,2,3,High
-103,Peter Jones,92,64,3,1,High
-104,Mary Lee,65,55,5,4,High
-105,David Chen,88,71,1,0,Medium
